@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Clangd
+.cache
+compile_commands.json
+
+# Project binaries and intermediate files
+bin/*
+obj/*
