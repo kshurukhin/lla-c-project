@@ -1,8 +1,6 @@
 #ifndef COMMON_H
 #define COMMON_H
 
-#define STATUS_ERROR   -1
-#define STATUS_SUCCESS 0
-
+#define EXIT_FATAL -1
 
 #endif

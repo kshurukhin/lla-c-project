@@ -61,3 +61,4 @@ compile_commands.json
 # Project binaries and intermediate files
 bin/*
 obj/*
+*.db
